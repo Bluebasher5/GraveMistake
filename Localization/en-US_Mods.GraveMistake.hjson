@@ -1,0 +1,67 @@
+# This file will automatically update with entries for new content after a build and reload.
+
+Items: {
+	GraveSword: {
+		DisplayName: Grave Sword
+		Tooltip:
+			'''
+			Template of an item
+			Replacing this tooltip is duty 
+			It's snowing on Mt.Fuji
+			'''
+	}
+
+	HauntingsMark: {
+		DisplayName: Hauntings Mark
+		Tooltip: ""
+	}
+
+	HauntedCrystalItem.DisplayName: Haunted Crystal Item
+}
+
+NPCs: {
+	TheFearOfTheDark.DisplayName: The Fear Of The Dark
+	CallOfTheDamned.DisplayName: Call Of The Damned
+	Damned.DisplayName: Damned
+	DamnedFloater.DisplayName: Damned Floater
+	DamnedStalker.DisplayName: Damned Stalker
+	DamnedWalker.DisplayName: Damned Walker
+	DamnedCrawler.DisplayName: Damned Crawler
+	DamnedCharger.DisplayName: Damned Charger
+
+	Mourner: {
+		Upgraded: Mods.GraveMistake.NPCs.Mourner.Upgraded
+		DeathMessage: Mods.GraveMistake.NPCs.Mourner.DeathMessage
+		DisplayName: Mourner
+
+		TownNPCMood: {
+			Content: I am content.
+			NoHome: I hate not having a home.
+			FarFromHome: I am too far from home.
+			LoveSpace: I love having so much space.
+			DislikeCrowded: I dislike how crowded I am.
+			HateCrowded: I hate how crowded I am.
+			LikeBiome: I like {BiomeName}.
+			DislikeBiome: I dislike {BiomeName}.
+			LoveNPC: I love {NPCName}.
+			LikeNPC: I like {NPCName}.
+			DislikeNPC: I dislike {NPCName}.
+			HateNPC: I hate {NPCName}.
+			LikeNPC_Princess: I like {NPCName}.
+			Princess_LovesNPC: I like {NPCName}.
+		}
+	}
+}
+
+Projectiles: {
+	FearStrike.DisplayName: Fear Strike
+	Sleek.DisplayName: Sleek
+	SleekHitbox.DisplayName: Sleek Hitbox
+	BoundBlast.DisplayName: Bound Blast
+	Bind.DisplayName: Bind
+	BindHitbox.DisplayName: Bind Hitbox
+	FearHitbox.DisplayName: Fear Hitbox
+	HauntedBlast.DisplayName: Haunted Blast
+	HauntedHitbox.DisplayName: Haunted Hitbox
+	DamnedBolt.DisplayName: Damned Bolt
+}
